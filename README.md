@@ -27,3 +27,7 @@ The program configures GPIO pin PC13 as a general-purpose output pin to control 
 - Learning RCC, MODER, OTYPER, PUPDR and BSRR registers.
 - Understanding active-low LED operation.
 - Implementing software delay functions.
+
+## Video Demonstration
+Watch the project demonstration here:
+https://youtu.be/cfqInH3etjc
